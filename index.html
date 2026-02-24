@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Garage Melkon C Enr - Votre expert automobile de confiance à Saint-Hubert. Service mécanique professionnel, rapide et fiable.">
+    <meta name="keywords" content="Garage Saint-Hubert, Mécanicien Saint-Hubert, Auto Repair Saint-Hubert">
+    <title>Garage Melkon C Enr</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#0f1115',
+                            darker: '#0a0b0e',
+                            light: '#1e2128',
+                            red: '#e63946',
+                            redHover: '#ff4d5a',
+                            gray: '#8a92a6'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        display: ['Syncopate', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syncopate:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AutoRepair",
+      "name": "Garage Melkon C Enr",
+      "image": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&q=80",
+      "@id": "",
+      "url": "",
+      "telephone": "(450) 462-1778",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "3410 Grande Allée",
+        "addressLocality": "Saint-Hubert",
+        "addressRegion": "QC",
+        "postalCode": "J4T 2T1",
+        "addressCountry": "CA"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 45.4950,
+        "longitude": -73.4350
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "07:00",
+        "closes": "17:30"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.3",
+        "reviewCount": "45"
+      }
+    }
+    </script>
+</head>
+<body class="bg-brand-dark text-white font-sans antialiased overflow-x-hidden">
+
+    <!-- Navbar -->
+    <nav class="fixed w-full z-50 bg-brand-dark/90 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center gap-3">
+                    <i data-lucide="wrench" class="text-brand-red w-8 h-8"></i>
+                    <span class="font-display text-xl tracking-wider">MELKON C</span>
+                </div>
+                
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#about" class="text-sm font-medium hover:text-brand-red transition-colors" data-i18n="nav.about">À Propos</a>
+                    <a href="#services" class="text-sm font-medium hover:text-brand-red transition-colors" data-i18n="nav.services">Services</a>
+                    <a href="#reviews" class="text-sm font-medium hover:text-brand-red transition-colors" data-i18n="nav.reviews">Avis</a>
+                    <a href="#contact" class="text-sm font-medium hover:text-brand-red transition-colors" data-i18n="nav.contact">Contact</a>
+                    
+                    <button id="langToggle" class="flex items-center gap-2 px-3 py-1 rounded-full border border-white/20 hover:border-brand-red transition-colors">
+                        <i data-lucide="globe" class="w-4 h-4"></i>
+                        <span id="langLabel" class="text-sm font-bold">FR</span>
+                    </button>
+                    
+                    <a href="tel:4504621778" class="bg-brand-red hover:bg-brand-redHover text-white px-5 py-2 rounded-md font-medium transition-all transform hover:scale-105 flex items-center gap-2">
+                        <i data-lucide="phone" class="w-4 h-4"></i>
+                        (450) 462-1778
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center pt-20">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&q=80" alt="Garage" class="w-full h-full object-cover opacity-30">
+            <div class="absolute inset-0 bg-gradient-to-r from-brand-dark via-brand-dark/80 to-transparent"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-brand-dark to-transparent"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="max-w-3xl gs-reveal">
+                <div class="flex items-center gap-2 mb-6">
+                    <div class="flex text-yellow-500">
+                        <i data-lucide="star" class="fill-current w-5 h-5"></i>
+                        <i data-lucide="star" class="fill-current w-5 h-5"></i>
+                        <i data-lucide="star" class="fill-current w-5 h-5"></i>
+                        <i data-lucide="star" class="fill-current w-5 h-5"></i>
+                        <i data-lucide="star-half" class="fill-current w-5 h-5"></i>
+                    </div>
+                    <span class="text-brand-gray text-sm" data-i18n="hero.rating">4.3 (45 avis)</span>
+                </div>
+                
+                <h1 class="text-5xl md:text-7xl font-display font-bold mb-6 leading-tight uppercase text-glow" data-i18n="hero.headline">
+                    Votre expert automobile de confiance à Saint-Hubert.
+                </h1>
+                <p class="text-xl md:text-2xl text-brand-gray mb-10 font-light" data-i18n="hero.subheadline">
+                    Service mécanique professionnel, rapide et fiable.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#contact" class="bg-brand-red hover:bg-brand-redHover text-center text-white px-8 py-4 rounded-md font-bold text-lg transition-all transform hover:scale-105 shadow-[0_0_20px_rgba(230,57,70,0.4)]" data-i18n="hero.btn1">
+                        Prendre rendez-vous
+                    </a>
+                    <a href="tel:4504621778" class="border border-white/30 hover:border-white hover:bg-white/5 text-center px-8 py-4 rounded-md font-bold text-lg transition-all flex items-center justify-center gap-2" data-i18n="hero.btn2">
+                        <i data-lucide="phone" class="w-5 h-5"></i>
+                        Appeler maintenant
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-brand-darker relative border-t border-white/5 metallic-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="gs-reveal">
+                    <h2 class="text-sm font-bold tracking-widest text-brand-red uppercase mb-3" data-i18n="about.label">À Propos de Nous</h2>
+                    <h3 class="text-3xl md:text-4xl font-display font-bold mb-6" data-i18n="about.title">L'Honnêteté au Coeur de Notre Métier</h3>
+                    <div class="bg-brand-light p-8 rounded-2xl border border-white/5 shadow-2xl">
+                        <i data-lucide="quote" class="text-brand-red/30 w-12 h-12 mb-4"></i>
+                        <p class="text-lg leading-relaxed text-gray-300" data-i18n="about.text">
+                            Garage Melkon C Enr offre des services mécaniques professionnels avec une approche honnête et transparente. Notre priorité est la sécurité et la satisfaction de nos clients.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-2 gap-4 gs-reveal">
+                    <div class="bg-brand-light p-6 rounded-xl border border-white/5 hover:border-brand-red/50 transition-colors">
+                        <i data-lucide="users" class="text-brand-red w-8 h-8 mb-4"></i>
+                        <h4 class="font-bold text-xl mb-2" data-i18n="trust.reviews">45 avis clients</h4>
+                        <p class="text-sm text-brand-gray" data-i18n="trust.reviews_sub">Confiance prouvée</p>
+                    </div>
+                    <div class="bg-brand-light p-6 rounded-xl border border-white/5 hover:border-brand-red/50 transition-colors">
+                        <i data-lucide="shield-check" class="text-brand-red w-8 h-8 mb-4"></i>
+                        <h4 class="font-bold text-xl mb-2" data-i18n="trust.honest">Service honnête</h4>
+                        <p class="text-sm text-brand-gray" data-i18n="trust.honest_sub">Transparence totale</p>
+                    </div>
+                    <div class="bg-brand-light p-6 rounded-xl border border-white/5 hover:border-brand-red/50 transition-colors">
+                        <i data-lucide="tool" class="text-brand-red w-8 h-8 mb-4"></i>
+                        <h4 class="font-bold text-xl mb-2" data-i18n="trust.exp">Mécaniciens expérimentés</h4>
+                        <p class="text-sm text-brand-gray" data-i18n="trust.exp_sub">Expertise technique</p>
+                    </div>
+                    <div class="bg-brand-light p-6 rounded-xl border border-white/5 hover:border-brand-red/50 transition-colors">
+                        <i data-lucide="coins" class="text-brand-red w-8 h-8 mb-4"></i>
+                        <h4 class="font-bold text-xl mb-2" data-i18n="trust.price">Prix compétitifs</h4>
+                        <p class="text-sm text-brand-gray" data-i18n="trust.price_sub">Juste valeur</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-brand-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16 gs-reveal">
+                <h2 class="text-sm font-bold tracking-widest text-brand-red uppercase mb-3" data-i18n="services.label">Nos Services</h2>
+                <h3 class="text-3xl md:text-5xl font-display font-bold">Expertise Complète</h3>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Service Cards -->
+                <div class="service-card p-8 rounded-2xl bg-brand-light border border-white/5 gs-reveal">
+                    <i data-lucide="settings" class="text-brand-red w-10 h-10 mb-6"></i>
+                    <h4 class="text-xl font-bold mb-3" data-i18n="services.s1">Réparation générale</h4>
+                    <p class="text-brand-gray text-sm">Solutions complètes pour tous types de problèmes mécaniques.</p>
+                </div>
+                
+                <div class="service-card p-8 rounded-2xl bg-brand-light border border-white/5 gs-reveal">
+                    <i data-lucide="activity" class="text-brand-red w-10 h-10 mb-6"></i>
+                    <h4 class="text-xl font-bold mb-3" data-i18n="services.s2">Diagnostic moteur</h4>
+                    <p class="text-brand-gray text-sm">Analyse informatisée de pointe pour détecter les anomalies.</p>
+                </div>
+                
+                <div class="service-card p-8 rounded-2xl bg-brand-light border border-white/5 gs-reveal">
+                    <i data-lucide="disc" class="text-brand-red w-10 h-10 mb-6"></i>
+                    <h4 class="text-xl font-bold mb-3" data-i18n="services.s3">Freins & suspension</h4>
+                    <p class="text-brand-gray text-sm">Entretien crucial pour votre sécurité sur la route.</p>
+                </div>
+                
+                <div class="service-card p-8 rounded-2xl bg-brand-light border border-white/5 gs-reveal">
+                    <i data-lucide="droplet" class="text-brand-red w-10 h-10 mb-6"></i>
+                    <h4 class="text-xl font-bold mb-3" data-i18n="services.s4">Changement d’huile</h4>
+                    <p class="text-brand-gray text-sm">Service rapide avec des huiles de haute qualité.</p>
+                </div>
+                
+                <div class="service-card p-8 rounded-2xl bg-brand-light border border-white/5 gs-reveal">
+                    <i data-lucide="search" class="text-brand-red w-10 h-10 mb-6"></i>
+                    <h4 class="text-xl font-bold mb-3" data-i18n="services.s5">Inspection mécanique</h4>
+                    <p class="text-brand-gray text-sm">Évaluation rigoureuse de l'état global de votre véhicule.</p>
+                </div>
+                
+                <div class="service-card p-8 rounded-2xl bg-brand-light border border-white/5 gs-reveal">
+                    <i data-lucide="shield" class="text-brand-red w-10 h-10 mb-6"></i>
+                    <h4 class="text-xl font-bold mb-3" data-i18n="services.s6">Entretien préventif</h4>
+                    <p class="text-brand-gray text-sm">Maximisez la durée de vie de votre automobile.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-24 bg-brand-darker border-y border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gs-reveal">
+                <div>
+                    <h2 class="text-sm font-bold tracking-widest text-brand-red uppercase mb-3" data-i18n="reviews.label">Témoignages</h2>
+                    <h3 class="text-3xl md:text-5xl font-display font-bold">Ce qu'ils disent</h3>
+                </div>
+                <div class="mt-4 md:mt-0 text-right">
+                    <div class="text-3xl font-bold text-white mb-1">4.3 / 5</div>
+                    <div class="flex text-yellow-500 justify-end mb-1">
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star-half" class="fill-current w-4 h-4"></i>
+                    </div>
+                    <div class="text-sm text-brand-gray" data-i18n="reviews.based">Basé sur 45 avis Google</div>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Reviews -->
+                <div class="bg-brand-dark p-8 rounded-2xl border border-white/5 gs-reveal">
+                    <div class="flex text-yellow-500 mb-4">
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                    </div>
+                    <p class="text-gray-300 mb-6 italic">"Excellent service, rapide et courtois. Le mécanicien m'a expliqué le problème clairement sans essayer de me vendre des choses inutiles."</p>
+                    <div class="font-bold">Marc-André T.</div>
+                </div>
+                
+                <div class="bg-brand-dark p-8 rounded-2xl border border-white/5 gs-reveal">
+                    <div class="flex text-yellow-500 mb-4">
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star-half" class="fill-current w-4 h-4"></i>
+                    </div>
+                    <p class="text-gray-300 mb-6 italic">"Prix très compétitifs pour la région. J'y vais pour mes changements d'huile et freins depuis 2 ans, jamais déçu."</p>
+                    <div class="font-bold">Sophie L.</div>
+                </div>
+                
+                <div class="bg-brand-dark p-8 rounded-2xl border border-white/5 gs-reveal">
+                    <div class="flex text-yellow-500 mb-4">
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                        <i data-lucide="star" class="fill-current w-4 h-4"></i>
+                    </div>
+                    <p class="text-gray-300 mb-6 italic">"Garage honnête. J'ai eu un problème de moteur et ils l'ont réglé le jour même. Je recommande fortement."</p>
+                    <div class="font-bold">Jean C.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact -->
+    <section id="contact" class="py-24 bg-brand-dark relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <div class="gs-reveal">
+                    <h2 class="text-3xl md:text-5xl font-display font-bold mb-8" data-i18n="contact.title">Contactez-nous</h2>
+                    
+                    <div class="space-y-8 mb-10">
+                        <div class="flex items-start gap-4">
+                            <div class="bg-brand-light p-3 rounded-lg border border-white/10">
+                                <i data-lucide="map-pin" class="text-brand-red w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-1" data-i18n="contact.address">Adresse</h4>
+                                <p class="text-brand-gray">3410 Grande Allée<br>Saint-Hubert, QC J4T 2T1</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="bg-brand-light p-3 rounded-lg border border-white/10">
+                                <i data-lucide="phone" class="text-brand-red w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-lg mb-1" data-i18n="contact.phone">Téléphone</h4>
+                                <a href="tel:4504621778" class="text-white hover:text-brand-red transition-colors text-xl">(450) 462-1778</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="bg-brand-light p-3 rounded-lg border border-white/10">
+                                <i data-lucide="clock" class="text-brand-red w-6 h-6"></i>
+                            </div>
+                            <div class="w-full max-w-xs">
+                                <h4 class="font-bold text-lg mb-2" data-i18n="contact.hours">Heures d'ouverture</h4>
+                                <div class="flex justify-between text-sm text-brand-gray border-b border-white/10 pb-2 mb-2">
+                                    <span data-i18n="days.monfri">Lun – Ven:</span>
+                                    <span class="text-white">7:00 – 17:30</span>
+                                </div>
+                                <div class="flex justify-between text-sm text-brand-gray border-b border-white/10 pb-2 mb-2">
+                                    <span data-i18n="days.sat">Samedi:</span>
+                                    <span class="text-brand-red" data-i18n="days.closed">Fermé</span>
+                                </div>
+                                <div class="flex justify-between text-sm text-brand-gray">
+                                    <span data-i18n="days.sun">Dimanche:</span>
+                                    <span class="text-brand-red" data-i18n="days.closed">Fermé</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="gs-reveal">
+                    <!-- Form -->
+                    <form class="bg-brand-light p-8 rounded-2xl border border-white/5 mb-8">
+                        <h4 class="text-2xl font-bold mb-6" data-i18n="contact.form_title">Envoyer un message</h4>
+                        <div class="space-y-4">
+                            <div>
+                                <input type="text" placeholder="Nom complet" class="w-full bg-brand-dark border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-brand-red transition-colors" data-i18n-placeholder="contact.ph_name">
+                            </div>
+                            <div>
+                                <input type="email" placeholder="Email" class="w-full bg-brand-dark border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-brand-red transition-colors" data-i18n-placeholder="contact.ph_email">
+                            </div>
+                            <div>
+                                <textarea placeholder="Votre message" rows="4" class="w-full bg-brand-dark border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-brand-red transition-colors" data-i18n-placeholder="contact.ph_msg"></textarea>
+                            </div>
+                            <button type="button" class="w-full bg-brand-red hover:bg-brand-redHover text-white font-bold py-3 px-4 rounded-lg transition-colors" data-i18n="contact.btn">
+                                Envoyer
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Map -->
+            <div class="mt-12 w-full h-96 rounded-2xl overflow-hidden border border-white/10 gs-reveal">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2797.747587766629!2d-73.4350!3d45.4950!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDXCsDI5JzQyLjAiTiA3M8KwMjYnMDYuMCJX!5e0!3m2!1sen!2sca!4v1600000000000!5m2!1sen!2sca" 
+                    width="100%" 
+                    height="100%" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-12 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="flex items-center gap-3">
+                    <i data-lucide="wrench" class="text-brand-red w-6 h-6"></i>
+                    <span class="font-display text-lg tracking-wider">MELKON C</span>
+                </div>
+                
+                <p class="text-brand-gray text-center font-medium" data-i18n="footer.tagline">
+                    « Garage Melkon C Enr — Votre sécurité, notre priorité. »
+                </p>
+                
+                <div class="flex space-x-4">
+                    <a href="#" class="text-brand-gray hover:text-white transition-colors"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                    <a href="#" class="text-brand-gray hover:text-white transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                </div>
+            </div>
+            
+            <div class="mt-8 pt-8 border-t border-white/10 text-center text-sm text-brand-gray/50">
+                &copy; <span id="year"></span> Garage Melkon C Enr. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script type="module" src="app.js"></script>
+</body>
+</html>
